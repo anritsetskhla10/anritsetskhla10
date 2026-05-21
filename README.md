@@ -17,7 +17,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently working as a **Full-Stack Developer at Delivo**
+- 🔭 Currently working as a **Full-Stack Developer at APOLLOCV**
 - 🌱 Expanding my backend capabilities by learning **Python** and mastering **SQL**
 - 💡 Developing interactive frontend applications and engaging portfolio projects
 - 👨‍💻 View my latest work at [My Portfolio](https://portfolio-theta-azure-59.vercel.app/)
