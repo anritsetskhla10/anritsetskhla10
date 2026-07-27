@@ -61,5 +61,5 @@
 ### 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anritsetskhla10&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anritsetskhla10&theme=radical&hide_border=true&timezone=Asia/Tbilisi&v=1" alt="GitHub Streak" />
 </p>
