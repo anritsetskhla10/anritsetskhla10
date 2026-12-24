@@ -3,6 +3,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open_to_work-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Open to work"/>
+  <a href="https://portfolio-anri.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="https://www.linkedin.com/in/anri-tsetskhlashvili-753a43297/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
