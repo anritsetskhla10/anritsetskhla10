@@ -1,78 +1,77 @@
-<h1 align="center">Hi 👋, I'm Anri Tsetskhlashvili</h1>
-<h3 align="center">Full-Stack Developer · Tbilisi, Georgia</h3>
+# Hi, I'm Anri Tsetskhlashvili
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open_to_work-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="Open to work"/>
-  <a href="https://portfolio-anri.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/anri-tsetskhlashvili-753a43297/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:anritsetskhla@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+Full-stack developer in Tbilisi, Georgia. I build web apps with React, Next.js and TypeScript, and backends with Python (Django, FastAPI) and PostgreSQL.
 
-<br/>
+I'm open to new roles.
 
-### 👨‍💻 About Me
+**[Portfolio](https://portfolio-anri.vercel.app)** · **[CV (PDF)](https://portfolio-anri.vercel.app/cv/Anri-Tsetskhlashvili-Full-Stack-Developer-EN.pdf)** · **[LinkedIn](https://www.linkedin.com/in/anri-tsetskhlashvili-753a43297/)** · **[anritsetskhla@gmail.com](mailto:anritsetskhla@gmail.com)**
 
-- 🚀 I build web products end to end, from the database schema to the last pixel
-- 💼 Most recently built **ApolloCV**, a career SaaS, from scratch: Next.js, Gemini API, parallel PDF export
-- 🏅 **Microsoft Certified: Azure Data Scientist Associate**
-- 🎓 Master's student in Informatics at Georgian Technical University
-- 🐍 Completed the **Python & Django backend course** at IT Academy Step
-- 🤖 Currently learning **AI automation** at Webiz Academy
-- 📫 Reach me at **[anritsetskhla@gmail.com](mailto:anritsetskhla@gmail.com)**
+## Projects you can open
 
-<br/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://apollocv.com"><img src="https://xuizbjcxalbkdilqqrmg.supabase.co/storage/v1/object/public/media/projects/apollocv/cover.png" alt="ApolloCV home page"></a>
+      <h3>ApolloCV</h3>
+      <p>A site for writing CVs and tailoring them to a vacancy. I built it alone: database, payments, AI features and PDF export.</p>
+      <p><sub>Next.js · TypeScript · Supabase · Gemini API</sub></p>
+      <p><a href="https://apollocv.com">Live</a> · <a href="https://portfolio-anri.vercel.app/en/projects/apollocv">How it works</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://darchi-hotel.vercel.app"><img src="https://xuizbjcxalbkdilqqrmg.supabase.co/storage/v1/object/public/media/projects/darchi/home.png" alt="Darchi home page"></a>
+      <h3>Darchi</h3>
+      <p>Hotel booking with an availability calendar and an owner dashboard. PostgreSQL itself refuses overlapping bookings.</p>
+      <p><sub>Django REST Framework · PostgreSQL · React · Docker</sub></p>
+      <p><a href="https://darchi-hotel.vercel.app">Live</a> · <a href="https://github.com/anritsetskhla10/hotel-reservation">Code</a> · <a href="https://portfolio-anri.vercel.app/en/projects/darchi-hotel-reservation">How it works</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pac-man-lab.vercel.app"><img src="https://xuizbjcxalbkdilqqrmg.supabase.co/storage/v1/object/public/media/projects/pac-man-lab/2.png" alt="Pac-Man Lab in 3D"></a>
+      <h3>Pac-Man Lab</h3>
+      <p>The arcade classic in 2D, 3D and first person, all on one game engine. Installs on a phone and works offline.</p>
+      <p><sub>React · Three.js · React Three Fiber · Vitest</sub></p>
+      <p><a href="https://pac-man-lab.vercel.app">Play</a> · <a href="https://github.com/anritsetskhla10/PAC-MAN">Code</a> · <a href="https://portfolio-anri.vercel.app/en/projects/pac-man-lab">How it works</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hangman-3d-anri.vercel.app"><img src="https://xuizbjcxalbkdilqqrmg.supabase.co/storage/v1/object/public/media/projects/hangman-3d/duel.png" alt="Hangman 3D, two-player game"></a>
+      <h3>Hangman 3D</h3>
+      <p>Georgian and English Hangman for one or two players. The server owns the rules and the timer, and keeps your seat for 60 seconds if you lose connection.</p>
+      <p><sub>FastAPI · WebSocket · Next.js · React Three Fiber</sub></p>
+      <p><a href="https://hangman-3d-anri.vercel.app">Play</a> (the free server may need a minute to wake up) · <a href="https://portfolio-anri.vercel.app/en/projects/hangman-3d">How it works</a></p>
+    </td>
+  </tr>
+</table>
 
-### 💼 Experience
+More with code: [StatX](https://github.com/anritsetskhla10/statX) (Excel and CSV files to dashboards), [Inquiry Kanban](https://github.com/anritsetskhla10/smti-kanban) (drag and drop board) and [Georgian NLP](https://github.com/anritsetskhla10/georgian-biolegal-nlp) (rule-based language tools, university project).
+
+Most of my work is in private repositories, so the code of ApolloCV and Hangman 3D is not public.
+
+## Experience
 
 | Company | Role | Period |
 |---|---|---|
-| **Gadget** | E-Commerce Manager | Aug 2026 – Present |
-| **ApolloCV** | Full-Stack Developer | Mar 2026 – Jun 2026 |
-| **Kan-Guroo** | Front-End Developer | Sep 2025 – Apr 2026 |
-| **Delivo** | Full Stack Developer & Systems Support | Sep 2024 – Mar 2026 |
-| **Unilab** | Front-End Developer | Apr 2024 – Nov 2024 |
+| Gadget | E-commerce Manager | Aug 2026 to now |
+| ApolloCV | Founder, Full-Stack Developer | Mar 2026 to Jun 2026 |
+| Kan-Guroo | Front-End Developer | Sep 2025 to Apr 2026 |
+| Delivo | Full-Stack Developer & Systems Support | Sep 2024 to Mar 2026 |
+| Unilab | Front-End Developer | Apr 2024 to Nov 2024 |
 
-<br/>
+## What I work with
 
-### 🛠️ Tech Stack & Tools
+**Frontend:** TypeScript, React, Next.js, Tailwind CSS, TanStack Query, Zustand, Three.js, React Native\
+**Backend:** Python, Django, FastAPI, Node.js, PostgreSQL, Redis, Supabase\
+**Tools:** Docker, Git, GitHub Actions, Vitest, Vercel, Microsoft Azure, Figma
 
-**Frontend**<br/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
+## Studies
 
-**Backend & Data**<br/>
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+- Master's degree in Computer Science, Georgian Technical University (since Sep 2025)
+- AI Automation course, Webiz Academy (since Dec 2026)
+- Microsoft Certified: Azure Data Scientist Associate
+- Python and Django backend course, IT Academy Step
 
-**Tools & Cloud**<br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-
-<br/>
-
-### 📊 GitHub Activity
+## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anritsetskhla10&theme=radical&hide_border=true&timezone=Asia/Tbilisi&v=1" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anritsetskhla10&theme=radical&hide_border=true&timezone=Asia/Tbilisi&v=1" alt="GitHub streak">
 </p>
