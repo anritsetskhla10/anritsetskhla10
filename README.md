@@ -43,7 +43,7 @@ I'm open to new roles.
   </tr>
 </table>
 
-More with code: [StatX](https://github.com/anritsetskhla10/statX) (Excel and CSV files to dashboards), [Inquiry Kanban](https://github.com/anritsetskhla10/smti-kanban) (drag and drop board) and [Georgian NLP](https://github.com/anritsetskhla10/georgian-biolegal-nlp) (rule-based language tools, university project).
+More with code: [Red Queen](https://github.com/anritsetskhla10/red-queen-coevolution) (foxes and rabbits evolving with a genetic algorithm, [live](https://anritsetskhla10.github.io/red-queen-coevolution/)), [StatX](https://github.com/anritsetskhla10/statX) (Excel and CSV files to dashboards), [Inquiry Kanban](https://github.com/anritsetskhla10/smti-kanban) (drag and drop board) and [Georgian NLP](https://github.com/anritsetskhla10/georgian-biolegal-nlp) (rule-based language tools, university project).
 
 Most of my work is in private repositories, so the code of ApolloCV and Hangman 3D is not public.
 
